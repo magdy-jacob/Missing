@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# ⛪ منظومة الافتقاد والاعتراف الرعوية (Coptic Church Follow-up System)
 
-## Getting Started
+![Version](https://img.shields.io/badge/version-1.0.0-purple)
+![Next.js](https://img.shields.io/badge/Next.js-15-black)
+![TailwindCSS](https://img.shields.io/badge/Tailwind-CSS-blue)
+![Bilingual](https://img.shields.io/badge/Language-Arabic%20%7C%20English-green)
 
-First, run the development server:
+نظام إلكتروني متكامل لإدارة الافتقاد والاعتراف في الكنيسة، مصمم لتسهيل العمل الرعوي وتوفير رؤية شاملة للآباء الكهنة والخدام حول احتياجات الشعب الروحية والاجتماعية.
 
+---
+
+## ✨ المميزات الرئيسية (Key Features)
+
+### 🌍 دعم كامل للغتين (Bilingual Support)
+- واجهة مستخدم كاملة باللغتين العربية والإنجليزية.
+- دعم كامل للاتجاهات (RTL/LTR) لضمان أفضل تجربة مستخدم.
+
+### 👥 إدارة الأدوار (Role-based Access)
+- **بوابة الكاهن (Priest Portal):** لمتابعة التكليفات، جلسات الاعتراف، والإرشاد الروحي الخاص.
+- **بوابة الخادم (Servant Portal):** لمتابعة المخدومين وتسجيل الزيارات والمكالمات.
+- **بوابة الأدمن (Admin Portal):** لإدارة البيانات الأساسية، توزيع الخدام، ومتابعة الإحصائيات العامة.
+
+### 📋 نظام التكليفات (Assignment System)
+- توزيع المهام (افتقاد/اعتراف) على الكهنة والخدام.
+- تتبع حالة المهمة (قيد الانتظار، تم التنفيذ، متأخرة).
+
+### 📓 سجل الاعترافات والإرشاد (Confession & Guidance)
+- **خصوصية تامة:** سجل خاص بالآباء الكهنة فقط لا يظهر للخدام أو الأدمن.
+- تتبع تاريخ آخر اعتراف تلقائياً وربطه بالإشعارات.
+- تسجيل ملاحظات الإرشاد الروحي لكل شخص.
+
+### 📊 إحصائيات وبيانات شاملة
+- عرض بيانات الشخص (شخصية، عائلية، روحية، وظيفية).
+- حساب تلقائي لآخر زيارة وآخر اعتراف من واقع السجل الفعلي.
+- تنبيهات بأعياد الميلاد والمناسبات القادمة.
+
+---
+
+## 🚀 التقنيات المستخدمة (Tech Stack)
+
+- **Frontend:** [Next.js 15](https://nextjs.org/) (App Router)
+- **Styling:** [Tailwind CSS](https://tailwindcss.com/)
+- **Animations:** [Framer Motion](https://www.framer.com/motion/)
+- **Icons:** [Lucide React](https://lucide.dev/)
+- **Notifications:** [SweetAlert2](https://sweetalert2.github.io/)
+- **State Management:** React Context API & Hooks
+
+---
+
+## 🛠️ التشغيل والتركيب (Installation)
+
+1. قم بتحميل المشروع (Clone):
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone https://github.com/your-username/church-followup-system.git
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. تثبيت الحزم (Install dependencies):
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. تشغيل المشروع في وضع التطوير (Run development server):
+```bash
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. افتح المتصفح على: `http://localhost:3000`
 
-## Learn More
+---
 
-To learn more about Next.js, take a look at the following resources:
+## 📂 هيكلة المشروع (Project Structure)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```text
+src/
+├── app/              # المسارات وصفحات التطبيق (App Router)
+├── components/       # المكونات القابلة لإعادة الاستخدام (Shared, Priest, Servant, Admin)
+├── hooks/            # الخطافات المخصصة (useLanguage, etc.)
+├── lib/              # الدوال المساعدة، البيانات الوهمية (Mock-data)، التنبيهات
+├── types/            # تعريفات TypeScript
+└── context/          # إدارة الحالة (LanguageProvider, ThemeProvider)
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## 🎨 فلسفة التصميم (Design Philosophy)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+تم تصميم النظام بواجهة **Premium** تعتمد على:
+- **Glassmorphism:** استخدام الشفافية والظلال الناعمة.
+- **Micro-interactions:** حركات بسيطة تعزز تجربة المستخدم.
+- **Color Palette:** لوحة ألوان هادئة وراقية تناسب الروح الرعوية (Purple & Gold accents).
+- **Responsive:** تصميم متوافق مع كافة أحجام الشاشات (Mobile-First).
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+---
+
+## 📜 ترخيص (License)
+
+هذا المشروع متاح تحت ترخيص MIT.
+
+---
+
+## 📞 للتواصل (Contact)
+
+إذا كان لديك أي استفسار أو اقتراح، لا تتردد في التواصل معنا.
+
+**صنع بكل ❤️ لخدمة الكنيسة**
